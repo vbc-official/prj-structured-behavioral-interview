@@ -1,0 +1,17 @@
+{
+  "name": "prj-structured-behavioral-interview",
+  "displayName": "Conducting Calibration-Ready Structured Behavioral Interviews (Tổ chức phỏng vấn hành vi có cấu trúc sẵn sàng cho Calibration)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/prj-structured-behavioral-interview",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Conducting Calibration-Ready Structured Behavioral Interviews | Tổ chức phỏng vấn hành vi có cấu trúc sẵn sàng cho Calibration - Thiết kế bộ câu hỏi phỏng vấn hành vi theo khung",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply prj-structured-behavioral-interview (Tổ chức phỏng vấn hành vi có cấu trúc sẵn sàng cho Calibration) to my current task",
+    "Validate inputs and checklist for prj-structured-behavioral-interview"
+  ]
+}
